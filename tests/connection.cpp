@@ -65,7 +65,7 @@ TEST_CASE("connection")
         // Check that it is actually gone!
         REQUIRE_THROWS_WITH_AS(sess.getOneNode(leaf),
                                "Session::getOneNode: Couldn't get '/test_module:leafInt32': SR_ERR_LY\n"
-                               " Unknown/non-implemented module \"test_module\". (SR_ERR_LY)",
+                               " Not found module prefix \"test_module\" in path (prefix format JSON module names). (SR_ERR_LY)",
                                sysrepo::ErrorWithCode);
 
         conn->installModules(modules, searchDirs, initData, format);
@@ -80,7 +80,7 @@ TEST_CASE("connection")
         // Check that it is actually gone!
         REQUIRE_THROWS_WITH_AS(sess.getOneNode(leaf),
                                "Session::getOneNode: Couldn't get '/test_module:leafInt32': SR_ERR_LY\n"
-                               " Unknown/non-implemented module \"test_module\". (SR_ERR_LY)",
+                               " Not found module prefix \"test_module\" in path (prefix format JSON module names). (SR_ERR_LY)",
                                sysrepo::ErrorWithCode);
     }
 }
