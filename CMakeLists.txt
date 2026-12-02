@@ -28,7 +28,8 @@ option(WITH_EXAMPLES "Build examples" ON)
 
 find_package(PkgConfig)
 pkg_check_modules(LIBYANG_CPP REQUIRED libyang-cpp>=12 IMPORTED_TARGET)
-pkg_check_modules(SYSREPO REQUIRED sysrepo>=5.2.36 IMPORTED_TARGET)
+# actually, it's 5.3.3, but there's no such version yet
+pkg_check_modules(SYSREPO REQUIRED sysrepo>=5.3.2 IMPORTED_TARGET)
 
 include_directories(${CMAKE_CURRENT_SOURCE_DIR}/include)
 
