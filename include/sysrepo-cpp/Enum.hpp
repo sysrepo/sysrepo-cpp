@@ -187,7 +187,7 @@ enum class ContextFlags : uint32_t {
     Default = 0x00, /**< SR_CTX_DEFAULT */
     NoPrinted = 0x01, /**< SR_CTX_NO_PRINTED */
     LibYangPrivParsed = 0x02, /**< SR_CTX_SET_PRIV_PARSED */
-    CompileObsolete = 0x03, /**< SR_CTX_COMPILE_OBSOLETE */
+    CompileObsolete = 0x04, /**< SR_CTX_COMPILE_OBSOLETE */
 };
 
 constexpr ContextFlags operator|(const ContextFlags a, const ContextFlags b)
